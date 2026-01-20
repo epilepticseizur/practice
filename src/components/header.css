@@ -1,15 +1,36 @@
-
-
 .headerasd ul {
-    display: flex; 
+    display: flex;
     list-style: none;
     margin: 0;
     padding: 0;
     justify-content: center;
-    gap: 20px   ;
-    padding-top: 50px;
+    gap: 20px;
+    padding-top: 100px;
+    padding-left: 440px;
 }
-.headerasd{
+
+.headerasd {
     height: 200px;
     background-color: #f3e5e5;
+
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    gap: 20px;
+}
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+}
+.imgheader{
+    max-width: 100px;
+    max-height: 100px;
+    padding-top: 50px;
 }

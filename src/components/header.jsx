@@ -3,6 +3,7 @@ import "./header.css";
 function Header() {
   return (
     <nav className="headerasd">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/100x100_logo.png" alt="" className="imgheader"/>
       <ul>
         <li><Link to="/">Головна</Link></li>
         <li><Link to="/about">Про нас</Link></li>

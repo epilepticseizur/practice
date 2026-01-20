@@ -40,8 +40,8 @@ function Contact() {
                     <p>📧 Пошта: info@yourtravel.com</p>
                     <p>📞 Телефон: +380 99 123 45 67</p>
 
-                    <div>
-                        asdads {seconds} секунд
+                    <div className="timer">
+                        залишилось {seconds} секунд
                     </div>
                 </div>
 
